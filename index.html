@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Ninefold Sky RPG — Coming Soon</title>
-  <meta name="description" content="Ninefold Salvage RPG launches Feb 28, 2026. Solo or co-op Ark-ruin contracts in The Ninefold Sky." />
+  <meta name="description" content="Ninefold Salvage RPG launches Apr 4, 2026 at 9:00 AM ET. Solo or co-op Ark-ruin contracts in The Ninefold Sky." />
 
   <style>
     :root { color-scheme: dark; }
@@ -150,7 +150,6 @@
       font-size: 13px;
       color: rgba(92,255,214,.9);
     }
-    .hidden { display: none; }
     footer {
       margin-top: 16px;
       color: rgba(234,240,255,.55);
@@ -168,7 +167,7 @@
       <p class="sub">
         <strong>Ninefold Salvage</strong>: Ark-ruin contracts you can play solo or co-op — set in <em>The Ninefold Sky</em>.
         <br />
-        <strong>Launching February 28, 2026 (Eastern Time).</strong>
+        <strong>Launching April 4, 2026 at 9:00 AM (Eastern Time).</strong>
       </p>
 
       <div class="grid">
@@ -218,7 +217,7 @@
           </ul>
           <p class="fine">
             Domain: <strong>ninefoldskyrpg.com</strong><br/>
-            Launch target: <strong>Feb 28, 2026</strong> (ET)
+            Launch target: <strong>Apr 4, 2026 — 9:00 AM ET</strong>
           </p>
         </div>
       </div>
@@ -230,9 +229,9 @@
   </div>
 
   <script>
-    // Launch moment: Feb 28, 2026 at 00:00 Eastern Time (UTC-05:00)
-    // If you later want a specific time (e.g., 12:00 ET), change the "T00:00:00" part.
-    const launchTs = new Date("2026-02-28T00:00:00-05:00").getTime();
+    // Launch moment: Apr 4, 2026 at 09:00 Eastern Time.
+    // Apr 4 is during Daylight Saving Time in New York, so ET is UTC-04:00.
+    const launchTs = new Date("2026-04-04T09:00:00-04:00").getTime();
 
     const elDays = document.getElementById("days");
     const elHours = document.getElementById("hours");
@@ -252,7 +251,7 @@
         elHours.textContent = "00";
         elMins.textContent = "00";
         elSecs.textContent = "00";
-        elStatus.textContent = "LAUNCH DAY — stand by for deployment.";
+        elStatus.textContent = "LAUNCH DAY — Ninefold Sky RPG is deploying now.";
         return;
       }
 
@@ -267,7 +266,7 @@
       elMins.textContent = pad(mins);
       elSecs.textContent = pad(secs);
 
-      elStatus.textContent = "Counting down to Feb 28, 2026 (Eastern Time).";
+      elStatus.textContent = "Counting down to Apr 4, 2026 at 9:00 AM (Eastern Time).";
     }
 
     tick();
