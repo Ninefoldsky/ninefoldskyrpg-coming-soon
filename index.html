@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ninefold Sky RPG — Coming Soon</title>
+  <meta name="description" content="Ninefold Salvage RPG launches Feb 28, 2026. Solo or co-op Ark-ruin contracts in The Ninefold Sky." />
+
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 20% 20%, rgba(92,142,255,.25), transparent 60%),
+                  radial-gradient(900px 500px at 80% 30%, rgba(0,255,190,.12), transparent 55%),
+                  #05070c;
+      color: #eaf0ff;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+    }
+    .wrap {
+      width: min(980px, 92vw);
+      padding: 36px 20px;
+    }
+    .card {
+      background: rgba(10, 14, 24, 0.72);
+      border: 1px solid rgba(140, 170, 255, 0.18);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 18px 60px rgba(0,0,0,.45);
+      backdrop-filter: blur(10px);
+    }
+    .badge {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(92,142,255,.14);
+      border: 1px solid rgba(92,142,255,.28);
+      font-size: 13px;
+      letter-spacing: .2px;
+    }
+    .dot {
+      width: 8px; height: 8px;
+      border-radius: 999px;
+      background: #5cffd6;
+      box-shadow: 0 0 18px rgba(92,255,214,.8);
+    }
+    h1 {
+      margin: 16px 0 6px;
+      font-size: clamp(28px, 4vw, 46px);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0 0 18px;
+      color: rgba(234,240,255,.82);
+      font-size: 16px;
+      line-height: 1.45;
+      max-width: 70ch;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 14px 0 0;
+    }
+    .tile {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: 14px;
+      padding: 14px 12px;
+      text-align: center;
+    }
+    .num {
+      font-size: clamp(26px, 4vw, 42px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .lbl {
+      margin-top: 4px;
+      font-size: 12px;
+      color: rgba(234,240,255,.72);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .right {
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .right h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      letter-spacing: .2px;
+    }
+    .bullets {
+      margin: 0;
+      padding-left: 18px;
+      color: rgba(234,240,255,.82);
+      line-height: 1.55;
+      font-size: 14px;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(92,142,255,.35);
+      background: rgba(92,142,255,.16);
+      color: #eaf0ff;
+      text-decoration: none;
+      font-weight: 650;
+      font-size: 14px;
+    }
+    .btn.secondary {
+      border-color: rgba(255,255,255,.18);
+      background: rgba(255,255,255,.06);
+      font-weight: 600;
+    }
+    .fine {
+      margin-top: 14px;
+      font-size: 12px;
+      color: rgba(234,240,255,.62);
+      line-height: 1.45;
+    }
+    .status {
+      margin-top: 10px;
+      font-size: 13px;
+      color: rgba(92,255,214,.9);
+    }
+    .hidden { display: none; }
+    footer {
+      margin-top: 16px;
+      color: rgba(234,240,255,.55);
+      font-size: 12px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge"><span class="dot"></span> Launch Countdown</div>
+
+      <h1>Ninefold Sky RPG</h1>
+      <p class="sub">
+        <strong>Ninefold Salvage</strong>: Ark-ruin contracts you can play solo or co-op — set in <em>The Ninefold Sky</em>.
+        <br />
+        <strong>Launching February 28, 2026 (Eastern Time).</strong>
+      </p>
+
+      <div class="grid">
+        <div>
+          <div class="countdown" aria-label="Countdown">
+            <div class="tile">
+              <div class="num" id="days">—</div>
+              <div class="lbl">Days</div>
+            </div>
+            <div class="tile">
+              <div class="num" id="hours">—</div>
+              <div class="lbl">Hours</div>
+            </div>
+            <div class="tile">
+              <div class="num" id="mins">—</div>
+              <div class="lbl">Minutes</div>
+            </div>
+            <div class="tile">
+              <div class="num" id="secs">—</div>
+              <div class="lbl">Seconds</div>
+            </div>
+          </div>
+
+          <div class="status" id="status"></div>
+
+          <div class="actions">
+            <!-- Replace the email address with yours later -->
+            <a class="btn" href="mailto:hello@ninefoldskyrpg.com?subject=Notify%20me%20about%20Ninefold%20Sky%20RPG&body=Please%20notify%20me%20when%20Ninefold%20Sky%20RPG%20launches.">
+              Notify Me
+            </a>
+            <a class="btn secondary" href="#" onclick="alert('Coming soon.'); return false;">
+              Learn More
+            </a>
+          </div>
+
+          <p class="fine">
+            Tip: When the full RPG goes live, you’ll replace this page with the app — the URL in your books stays the same.
+          </p>
+        </div>
+
+        <div class="right">
+          <h3>What to expect</h3>
+          <ul class="bullets">
+            <li>Crunchy, tactical rules with clocks, loot tags, and hazards</li>
+            <li>DM-less play with an oracle + structured mission flow</li>
+            <li>New worlds added as the Kagen Cycle expands</li>
+          </ul>
+          <p class="fine">
+            Domain: <strong>ninefoldskyrpg.com</strong><br/>
+            Launch target: <strong>Feb 28, 2026</strong> (ET)
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Ninefold Sky RPG. An original game set in The Ninefold Sky universe.
+    </footer>
+  </div>
+
+  <script>
+    // Launch moment: Feb 28, 2026 at 00:00 Eastern Time (UTC-05:00)
+    // If you later want a specific time (e.g., 12:00 ET), change the "T00:00:00" part.
+    const launchTs = new Date("2026-02-28T00:00:00-05:00").getTime();
+
+    const elDays = document.getElementById("days");
+    const elHours = document.getElementById("hours");
+    const elMins = document.getElementById("mins");
+    const elSecs = document.getElementById("secs");
+    const elStatus = document.getElementById("status");
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function pad(n) { return String(n).padStart(2, "0"); }
+
+    function tick() {
+      const now = Date.now();
+      let diff = launchTs - now;
+
+      if (diff <= 0) {
+        elDays.textContent = "0";
+        elHours.textContent = "00";
+        elMins.textContent = "00";
+        elSecs.textContent = "00";
+        elStatus.textContent = "LAUNCH DAY — stand by for deployment.";
+        return;
+      }
+
+      const totalSeconds = Math.floor(diff / 1000);
+      const days = Math.floor(totalSeconds / 86400);
+      const hours = Math.floor((totalSeconds % 86400) / 3600);
+      const mins = Math.floor((totalSeconds % 3600) / 60);
+      const secs = totalSeconds % 60;
+
+      elDays.textContent = String(days);
+      elHours.textContent = pad(hours);
+      elMins.textContent = pad(mins);
+      elSecs.textContent = pad(secs);
+
+      elStatus.textContent = "Counting down to Feb 28, 2026 (Eastern Time).";
+    }
+
+    tick();
+    setInterval(tick, 1000);
+  </script>
+</body>
+</html>
